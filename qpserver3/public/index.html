@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QazaqPrime — пәтерлер каталогы</title>
+    <link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="vendor/fonts/onest.css">
+    <link rel="stylesheet" href="vendor/fonts/cormorant.css">
+    <link rel="stylesheet" href="vendor/phosphor/regular/style.css">
+    <link rel="stylesheet" href="vendor/phosphor/fill/style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+
+    <header id="appHeader" class="site-header"></header>
+
+    <main>
+        <section class="hero container">
+            <div class="hero-top">
+                <h1 class="display">Өзіңізге лайық<br><em>үйді табыңыз.</em></h1>
+                <div class="hero-count">
+                    <strong id="heroCount">0</strong>
+                    <span>ұсыныс, 12 қалада<br>жалға беру және сату</span>
+                </div>
+            </div>
+
+            <div class="deal-tabs">
+                <button type="button" class="deal-tab active" data-deal="buy">Сатып алу</button>
+                <button type="button" class="deal-tab" data-deal="rent">Жалға алу</button>
+            </div>
+            <form class="search-bar" id="homeSearch">
+                <label class="sf">
+                    <span>Қала</span>
+                    <select id="hsCity"></select>
+                </label>
+                <label class="sf">
+                    <span>Бөлме саны</span>
+                    <select id="hsRooms">
+                        <option value="">Кез келген</option>
+                        <option value="1">1 бөлме</option>
+                        <option value="2">2 бөлме</option>
+                        <option value="3">3 бөлме</option>
+                        <option value="4">4 және көп</option>
+                    </select>
+                </label>
+                <label class="sf">
+                    <span>Бағасы, ₸ (дейін)</span>
+                    <input type="number" id="hsMaxPrice" min="0" placeholder="Кез келген">
+                </label>
+                <button type="submit" class="btn btn-dark"><i class="ph ph-magnifying-glass"></i> Іздеу</button>
+            </form>
+        </section>
+
+        <section class="section container">
+            <div class="section-head">
+                <h2>Танымал ұсыныстар</h2>
+                <a href="catalog.html?sort=popular">Барлығын көру</a>
+            </div>
+            <div class="listing-grid" id="popularGrid"></div>
+        </section>
+
+        <section class="section container">
+            <div class="section-head">
+                <h2>Жаңа хабарландырулар</h2>
+                <a href="catalog.html">Каталогқа өту</a>
+            </div>
+            <div class="row-list" id="newList"></div>
+        </section>
+
+        <section class="band">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Танымал қалалар</h2>
+                </div>
+                <div class="city-index" id="cityIndex"></div>
+            </div>
+        </section>
+
+        <section class="section container">
+            <div class="section-head">
+                <h2>Неге QazaqPrime</h2>
+            </div>
+            <div class="benefits">
+                <div class="benefit">
+                    <i class="ph ph-chat-circle-text"></i>
+                    <h3>Иесімен тікелей</h3>
+                    <p>Делдалсыз: WhatsApp немесе қоңырау арқылы бірден хабарласыңыз.</p>
+                </div>
+                <div class="benefit">
+                    <i class="ph ph-seal-check"></i>
+                    <h3>Нақты бағалар</h3>
+                    <p>Әр хабарландыруда баға, ауданы, қабаты және пәтер күйі көрсетілген.</p>
+                </div>
+                <div class="benefit">
+                    <i class="ph ph-camera"></i>
+                    <h3>Өз фотоларыңыз</h3>
+                    <p>Сатушылар пәтердің нақты суреттерін өздері жүктейді.</p>
+                </div>
+                <div class="benefit">
+                    <i class="ph ph-shield-check"></i>
+                    <h3>Қауіпсіз аккаунт</h3>
+                    <p>Құпиясөздер шифрланып сақталады, хабарландыруды тек иесі өшіре алады.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="globalModals"></div>
+    <div class="toast-stack" id="toastContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

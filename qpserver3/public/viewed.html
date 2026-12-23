@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Қаралғандар — QazaqPrime</title>
+    <link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="vendor/fonts/onest.css">
+    <link rel="stylesheet" href="vendor/fonts/cormorant.css">
+    <link rel="stylesheet" href="vendor/phosphor/regular/style.css">
+    <link rel="stylesheet" href="vendor/phosphor/fill/style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="viewed">
+
+    <header id="appHeader" class="site-header"></header>
+
+    <main class="container page">
+        <div class="page-title">
+            <h1>Қаралғандар</h1>
+            <p>Соңғы қараған пәтерлеріңіз.</p>
+        </div>
+        <div class="toolbar" style="margin-top: 0;">
+            <span></span>
+            <button type="button" class="btn btn-outline btn-sm" onclick="clearViewedHistory()">Тарихты тазарту</button>
+        </div>
+        <div class="listing-grid" id="viewedGrid"></div>
+    </main>
+
+    <div id="globalModals"></div>
+    <div class="toast-stack" id="toastContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

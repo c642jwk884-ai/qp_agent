@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог — QazaqPrime</title>
+    <link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="vendor/fonts/onest.css">
+    <link rel="stylesheet" href="vendor/fonts/cormorant.css">
+    <link rel="stylesheet" href="vendor/phosphor/regular/style.css">
+    <link rel="stylesheet" href="vendor/phosphor/fill/style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="catalog">
+
+    <header id="appHeader" class="site-header"></header>
+
+    <main class="container page">
+        <div class="page-title">
+            <h1>Каталог</h1>
+            <p id="catalogLead">Фильтрлерді таңдап, өзіңізге лайық пәтерді табыңыз.</p>
+        </div>
+
+        <form class="filter-bar" id="filterBar" onsubmit="return false">
+            <div class="field">
+                <label for="fDeal">Мәміле</label>
+                <select class="input" id="fDeal">
+                    <option value="">Барлығы</option>
+                    <option value="buy">Сатып алу</option>
+                    <option value="rent">Жалға алу</option>
+                </select>
+            </div>
+            <div class="field">
+                <label for="fCity">Қала</label>
+                <select class="input" id="fCity"></select>
+            </div>
+            <div class="field">
+                <label for="fDistrict">Аудан</label>
+                <select class="input" id="fDistrict"></select>
+            </div>
+            <div class="field">
+                <label for="fRooms">Бөлме саны</label>
+                <select class="input" id="fRooms">
+                    <option value="">Кез келген</option>
+                    <option value="1">1 бөлме</option>
+                    <option value="2">2 бөлме</option>
+                    <option value="3">3 бөлме</option>
+                    <option value="4">4 және көп</option>
+                </select>
+            </div>
+            <div class="field">
+                <label for="fMinPrice">Бағасы бастап, ₸</label>
+                <input type="number" class="input" id="fMinPrice" min="0" placeholder="0">
+            </div>
+            <div class="field">
+                <label for="fMaxPrice">Бағасы дейін, ₸</label>
+                <input type="number" class="input" id="fMaxPrice" min="0" placeholder="Кез келген">
+            </div>
+        </form>
+
+        <div class="toolbar">
+            <strong id="resultsCount">0 ұсыныс</strong>
+            <div class="toolbar-right">
+                <button type="button" class="btn btn-outline btn-sm" id="saveSearchBtn"><i class="ph ph-bookmark-simple"></i> Іздеуді сақтау</button>
+                <button type="button" class="btn btn-outline btn-sm" id="resetBtn">Тазарту</button>
+                <label class="sort-label">Сұрыптау
+                    <select class="input" id="fSort">
+                        <option value="new">Жаңалары бірінші</option>
+                        <option value="price_asc">Арзаннан қымбатқа</option>
+                        <option value="price_desc">Қымбаттан арзанға</option>
+                        <option value="popular">Көп қаралғандар</option>
+                    </select>
+                </label>
+                <div class="view-toggle" role="group" aria-label="Көрініс">
+                    <button type="button" data-view="grid" class="active" aria-label="Тор"><i class="ph ph-squares-four"></i></button>
+                    <button type="button" data-view="list" aria-label="Тізім"><i class="ph ph-list-bullets"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="listing-grid" id="catalogGrid"></div>
+        <div class="pagination-bar" id="paginationBar"></div>
+    </main>
+
+    <div id="globalModals"></div>
+    <div class="toast-stack" id="toastContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

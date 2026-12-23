@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" width="56" height="56">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7E5AE"/>
+      <stop offset="0.5" stop-color="#D9AE52"/>
+      <stop offset="1" stop-color="#A57A2C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="52%">
+      <stop offset="0" stop-color="#F3D68E" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#F3D68E" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#F3D68E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="52" height="52" rx="12" fill="#1F2321"/>
+  <rect x="2" y="2" width="52" height="52" rx="12" fill="url(#glow)"/>
+  <rect x="2.75" y="2.75" width="50.5" height="50.5" rx="11.25" fill="none" stroke="#D9AE52" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="27" cy="26.5" r="12.5" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <path d="M19.8 28 27 21.2l7.2 6.8" fill="none" stroke="url(#gold)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M33.2 33.2l6.6 6.6" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+</svg>
